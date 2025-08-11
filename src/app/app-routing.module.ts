@@ -1,7 +1,9 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-
-const routes: Routes = [];
+import { PrincipalComponent } from './componentes/principal/principal.component';
+const routes: Routes = [
+  { path: "palabrasmalas", component: PrincipalComponent }, 
+];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes)],

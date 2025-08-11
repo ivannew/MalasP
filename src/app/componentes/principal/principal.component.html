@@ -1,0 +1,13 @@
+<div class="container">
+  <h2>Detector de Malas Palabras</h2>
+
+  <textarea [(ngModel)]="comment" placeholder="Escribe tu comentario..."></textarea>
+  <br />
+  <button (click)="detectar()">Detectar</button>
+
+  <div class="result" >
+    <p><strong>Texto:</strong> {{ comment }}</p>
+    <p><strong>Contiene malas palabras:</strong> {{ containsBadWord ? 'Sí' : 'No' }}</p>
+    <p><strong>Score:</strong> {{ score }}</p>
+  </div>
+</div>
